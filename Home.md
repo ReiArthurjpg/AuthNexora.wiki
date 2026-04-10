@@ -20,7 +20,14 @@ Aprofunde-se na engenharia do sistema.
 Documentação dos endpoints e payloads.
 - [**Endpoints de Autenticação**](Endpoints-Auth): Registro, Login, Logout e Perfil.
 - [**Fluxo de Recuperação de Senha**](Endpoints-Recuperação): Esqueceu a senha, Validação de Token e Redefinição.
+- [**Google Authentication**](Endpoints-Google): Como funciona o fluxo de login social via Google OAuth2.
 - [**Gerando Spec OpenAPI**](OpenAPI-Swagger): Como atualizar o arquivo `openapi.json` via linha de comando.
+
+---
+
+## 🔐 Integrações e OAuth2
+Configurações de terceiros.
+- [**Google Cloud Console**](Configuração-Google): Passo a passo para criar credenciais e configurar a tela de consentimento.
 
 ---
 
